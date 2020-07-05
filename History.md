@@ -12,3 +12,11 @@ After more than a year of use, I got my son to help me in fixing the organizatio
 
 ## Reorganization
 The code was reorganized in July 2020 into packages and I used flake8 to clean up oddities in formatting and import statements.
+
+## Modifications
+There have been a number of modifications over the years to
+* assist in evaluating early private testing
+* obtain statistics per pod
+* obtain statistics over multiple users
+
+Once the Omnipod version of Loop was made public, the code is primarily used to assist in pod pairing issues.
