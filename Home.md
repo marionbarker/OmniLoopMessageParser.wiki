@@ -16,6 +16,10 @@ The modules can be used to
 * obtain statistics per pod or set of pods in file
 * obtain statistics over multiple users
 
+## Personal Use
+This is configured for my file system and my convenience.
+You will need to modify the fileio function getAnalysisIO.py in order to use for yourself.
+
 ## Outline
 1. Top Level Functions
 1. Packages
