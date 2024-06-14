@@ -25,3 +25,4 @@ You will need to modify the fileio function getAnalysisIO.py in order to use for
 1. Packages
 1. Methods
 1. History and Acknowledgements
+1. Parse HEX Strings
