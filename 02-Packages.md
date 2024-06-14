@@ -6,48 +6,22 @@
 
 ### analysis
 * analyzeAllPodsInDeviceLog.py
-
-placeholder
-
 * analyzePodMessages.py
-
-placeholder
-
 * checkAction.py
-
-placeholder
-
 * podInitAnalysis.py
-
-placeholder
-
 * podStateAnalysis.py
-
-placeholder
 
 ### fileio
 
 * getAnalysisIO.py
-
-placeholder
-
 * get_file_list.py
-
-placeholder
-
 
 ### parser
 * messageLogs_functions.py
-
-placeholder
-
 * messagePatternParsing.py
-
-placeholder
 
 > * parse_01.py
 > * parse_02.py
-> * parse_0202.py
 > * parse_03.py
 > * parse_06.py
 > * parse_08.py
