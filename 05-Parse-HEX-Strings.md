@@ -1,4 +1,4 @@
-## Using iPython to parse single HEX Strings
+## Use iPython to parse single HEX Strings
 
 There are many times when it is convenient to parse a single HEX string.
 
