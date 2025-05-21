@@ -9,6 +9,10 @@ Expand this to parse the log_prev.txt and log.txt files from [FreeAPS X](https:/
 
 See https://github.com/openaps/openomni/wiki for information about pod messages.
 
+## Required packages
+
+Be sure to run `pip install -r requirements.txt` to ensure you have the required packages to use this parser.
+
 ## Overview
 The modules can be used to
 * assist in evaluating new features under test
