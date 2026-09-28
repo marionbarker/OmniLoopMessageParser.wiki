@@ -34,3 +34,7 @@ As the code was modified, the parsing of the log file for FreeAPS X kept needing
 The ability to use DASH pods, in addition to Eros pods with a RileyLink, was added to Loop in (2022 February) and required some updates to the parser. This was subsequently picked up by the OpenAPS for iPhone repositories.
 
 As part of the testing, the output for one-line appended to a summary stats csv file, underwent several modifications.
+
+## Modifications for Omnipod 5
+
+The parser was modified, using Claude, to handle the extra messages needed for Omnipod 5 encryption. Those messages are ignored by the parser. Only the message content that goes to and from the pod is parsed.
